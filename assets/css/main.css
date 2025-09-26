@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body, html, #__nuxt {
+  @apply h-full w-full m-0 p-0;
+}
